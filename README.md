@@ -1,3 +1,6 @@
+> [!WARNING]
+> **Deprecated.** The experimental Moru plugin system has been retired. This repository is archived.
+
 # Moru Plugins
 
 English | [한국어](README.ko.md)
